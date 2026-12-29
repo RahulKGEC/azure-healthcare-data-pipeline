@@ -1,0 +1,13 @@
+{
+	"name": "DataSet_neon_healthcare_source",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_neon_healthcare_source_db",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "PostgreSqlV2Table",
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

@@ -1,0 +1,25 @@
+{
+	"name": "LS_neon_healthcare_source_db",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"description": "Neon Postgres source database",
+		"annotations": [],
+		"type": "PostgreSqlV2",
+		"typeProperties": {
+			"server": "ep-small-mouse-brkio242-pooler.c-6.ap-southeast-1.aws.neon.tech",
+			"port": 5432,
+			"database": "neondb",
+			"username": "neondb_owner",
+			"password": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "LS_KeyVault_healthcare",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "password-neon-healthcare-db"
+			},
+			"sslMode": 2,
+			"authenticationType": "Basic"
+		}
+	}
+}

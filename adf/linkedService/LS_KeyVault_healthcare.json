@@ -1,0 +1,12 @@
+{
+	"name": "LS_KeyVault_healthcare",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"description": "Key Vault for pipeline secrets",
+		"annotations": [],
+		"type": "AzureKeyVault",
+		"typeProperties": {
+			"baseUrl": "https://kv-01-healthcare-pipe.vault.azure.net/"
+		}
+	}
+}

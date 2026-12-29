@@ -1,0 +1,16 @@
+{
+	"name": "adf-01-azure-healthcare-data-pipeline",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "southindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "ce9711dd-7e2c-47a2-b876-d66ff4ec6368",
+		"tenantId": "0f2dfa84-5dcc-4de2-937e-ef9b8eecb087"
+	}
+}
