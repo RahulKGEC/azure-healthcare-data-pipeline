@@ -1,0 +1,24 @@
+{
+	"name": "LS_sql_healthcare_metadata",
+	"properties": {
+		"description": "Azure SQL metadata DB (ctrl schema: table_config, watermark, audit_log)",
+		"annotations": [],
+		"type": "AzureSqlDatabase",
+		"typeProperties": {
+			"server": "sqlserver-01-healthcare-pipe.database.windows.net",
+			"database": "sqldb_healthcare-metadata",
+			"encrypt": "mandatory",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "sqladmin_rahul",
+			"password": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "LS_KeyVault_healthcare",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "password-sql-healthcare-admin"
+			}
+		}
+	}
+}
