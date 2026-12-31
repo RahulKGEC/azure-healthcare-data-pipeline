@@ -6,9 +6,15 @@
 		"type": "AzureDatabricks",
 		"typeProperties": {
 			"domain": "https://adb-7405617940859991.11.azuredatabricks.net",
-			"authentication": "MSI",
-			"workspaceResourceId": "/subscriptions/8f3475f8-24d6-4d67-b9af-548de79a3add/resourceGroups/RG_01_azure-healthcare-data-pipeline/providers/Microsoft.Databricks/workspaces/data_bricks_ws-01-healthcare-pipe",
-			"existingClusterId": "1230-103943-68sq9yfv "
+			"accessToken": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "LS_KeyVault_healthcare",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "token-adf-databricks-healthcare-v2"
+			},
+			"existingClusterId": "1230-103943-68sq9yfv"
 		}
 	}
 }
